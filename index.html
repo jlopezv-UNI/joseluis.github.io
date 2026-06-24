@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GEOSÍSMICA INGENIERIA Y PROYECTOS BIM E.I.R.L.</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container nav-container">
+            <a href="#inicio" class="logo">
+                <img src="base_datos/1-Inicio/SOLO LOGO.png" alt="GEOSÍSMICA Logo" class="logo-img">
+                <span class="logo-text">GEOSÍSMICA</span>
+            </a>
+            <button class="mobile-nav-toggle" aria-controls="primary-navigation" aria-expanded="false">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+            <nav>
+                <ul id="primary-navigation" class="primary-navigation" data-visible="false">
+                    <li><a href="#inicio">Inicio</a></li>
+                    <li><a href="#servicios">Servicios</a></li>
+                    <li><a href="#portafolio">Portafolio BIM</a></li>
+                    <li><a href="#biblioteca">Biblioteca Técnica</a></li>
+                    <li><a href="#clima">Clima</a></li>
+                    <li><a href="#blog">Artículos y Opinión</a></li>
+                    <li><a href="#contacto" class="btn btn-outline">Contacto</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="inicio" class="hero">
+            <div class="container hero-container">
+                <div class="hero-image-col">
+                    <img src="base_datos/1-Inicio/SOLO LOGO.png" alt="Logotipo GEOSÍSMICA" class="hero-large-logo">
+                </div>
+                <div class="hero-text-col">
+                    <h1>GEOSÍSMICA</h1>
+                    <p class="subtitle">INGENIERÍA PARA UN TERRITORIO RESILIENTE</p>
+                    <p class="description">Soluciones avanzadas en ingeniería sísmica, geotecnia y modelado BIM para garantizar la seguridad y viabilidad de tus proyectos en cualquier entorno.</p>
+                    <div class="hero-buttons left-aligned">
+                        <a href="#portafolio" class="btn btn-primary">Ver Portafolio</a>
+                        <a href="#contacto" class="btn btn-secondary">Solicitar Asesoría</a>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-overlay"></div>
+        </section>
+
+        <!-- Servicios -->
+        <section id="servicios" class="section">
+            <div class="container">
+                <h2 class="section-title">Nuestros Servicios</h2>
+                <div class="grid services-grid">
+                    <div class="card">
+                        <div class="card-icon"><i class="fa-solid fa-earth-americas"></i></div>
+                        <h3>Ingeniería Geotécnica</h3>
+                        <p>Estudios de suelos, cimentaciones y análisis de estabilidad de taludes empleando tecnología de punta.</p>
+                    </div>
+                    <div class="card">
+                        <div class="card-icon"><i class="fa-solid fa-house-crack"></i></div>
+                        <h3>Diseño Sismorresistente</h3>
+                        <p>Evaluación y diseño integral de estructuras preparadas para soportar eventos sísmicos de gran magnitud.</p>
+                    </div>
+                    <div class="card">
+                        <div class="card-icon"><i class="fa-solid fa-map-location-dot"></i></div>
+                        <h3>Microzonificación</h3>
+                        <p>Estudios detallados de amenaza sísmica y respuesta del suelo a nivel local, regional y urbano.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Portafolio BIM -->
+        <section id="portafolio" class="section bg-light">
+            <div class="container">
+                <h2 class="section-title">Portafolio BIM</h2>
+                <p class="section-subtitle">Implementación de metodología BIM en proyectos de infraestructura, integrando Revit y Civil 3D.</p>
+                <div class="grid portfolio-grid">
+                    <div class="card">
+                        <div class="card-icon"><i class="fa-solid fa-building"></i></div>
+                        <h3>Modelado de Estructuras</h3>
+                        <p>Modelos LOD 350-400 en Revit para edificios corporativos y multifamiliares, asegurando la coordinación interdisciplinaria y detección de interferencias.</p>
+                        <a href="base_datos/2-Portafolio_BIM/Modelado de estructuras/" class="btn btn-outline btn-small mt-2">Explorar Proyectos</a>
+                    </div>
+                    <div class="card">
+                        <div class="card-icon"><i class="fa-solid fa-water"></i></div>
+                        <h3>Obras Hidráulicas</h3>
+                        <p>Diseño y modelado de presas, canales y defensas ribereñas optimizados mediante Civil 3D para una mejor gestión de recursos hídricos.</p>
+                        <a href="base_datos/2-Portafolio_BIM/Obras Hidraulicas/" class="btn btn-outline btn-small mt-2">Explorar Proyectos</a>
+                    </div>
+                    <div class="card">
+                        <div class="card-icon"><i class="fa-solid fa-mountain-sun"></i></div>
+                        <h3>Topografía y Terrenos</h3>
+                        <p>Procesamiento avanzado de superficies, cálculo de volúmenes y diseño geométrico preciso utilizando plataformas BIM especializadas.</p>
+                        <a href="base_datos/2-Portafolio_BIM/Topografia/" class="btn btn-outline btn-small mt-2">Explorar Proyectos</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Biblioteca Técnica Categorizada -->
+        <section id="biblioteca" class="section">
+            <div class="container">
+                <h2 class="section-title">Biblioteca Técnica</h2>
+                <p class="section-subtitle">Documentos, guías y normativas de consulta libre para profesionales de la ingeniería.</p>
+                
+                <div class="library-categories" style="margin-top: 3rem;">
+                    
+                    <!-- 1. Formatos IOARR -->
+                    <h3 class="category-title">Formatos IOARR</h3>
+                    <div class="table-container" style="margin-top: 1rem; margin-bottom: 2.5rem;">
+                        <table class="modern-table">
+                            <tbody>
+                                <tr>
+                                    <td>Formato 01: Registro de Inversiones de Optimización</td>
+                                    <td class="action-cell"><a href="base_datos/3-Biblioteca Tecnica/Formatos IOARR/" class="btn btn-outline btn-small"><i class="fa-solid fa-folder-open"></i> Acceder</a></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <!-- 2. Guías de Invierte.pe -->
+                    <h3 class="category-title">Guías de Invierte.pe</h3>
+                    <div class="table-container" style="margin-top: 1rem; margin-bottom: 2.5rem;">
+                        <table class="modern-table">
+                            <tbody>
+                                <tr>
+                                    <td>Guía General de Identificación, Formulación y Evaluación</td>
+                                    <td class="action-cell"><a href="base_datos/3-Biblioteca Tecnica/Guias de Invierte.pe/" class="btn btn-outline btn-small"><i class="fa-solid fa-folder-open"></i> Acceder</a></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <!-- 3. Ley de Contrataciones -->
+                    <h3 class="category-title">Ley de Contrataciones</h3>
+                    <div class="table-container" style="margin-top: 1rem; margin-bottom: 2.5rem;">
+                        <table class="modern-table">
+                            <tbody>
+                                <tr>
+                                    <td>Directiva 017-2023-CG-OAD</td>
+                                    <td class="action-cell"><a href="base_datos/3-Biblioteca Tecnica/Ley de contraciones/Directiva 017-2023-CG-OAD.pdf" target="_blank" class="btn btn-outline btn-small"><i class="fa-solid fa-file-pdf"></i> Descargar PDF</a></td>
+                                </tr>
+                                <tr>
+                                    <td>Ley 32069 y Reglamento 2026</td>
+                                    <td class="action-cell"><a href="base_datos/3-Biblioteca Tecnica/Ley de contraciones/LEY 32069 Y REGLAMENTO 2026.pdf" target="_blank" class="btn btn-outline btn-small"><i class="fa-solid fa-file-pdf"></i> Descargar PDF</a></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <!-- 4. Normativas Gestión del Riesgo -->
+                    <h3 class="category-title">Normativas Gestión del Riesgo</h3>
+                    <div class="table-container" style="margin-top: 1rem; margin-bottom: 2.5rem;">
+                        <table class="modern-table">
+                            <tbody>
+                                <tr>
+                                    <td>Manual para la Evaluación de Riesgos (CENEPRED)</td>
+                                    <td class="action-cell"><a href="base_datos/3-Biblioteca Tecnica/Normativas Gestion del Riesgo/" class="btn btn-outline btn-small"><i class="fa-solid fa-folder-open"></i> Acceder</a></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <!-- 5. Otras Normativas -->
+                    <h3 class="category-title">Otras Normativas</h3>
+                    <div class="table-container" style="margin-top: 1rem; margin-bottom: 2.5rem;">
+                        <table class="modern-table">
+                            <tbody>
+                                <tr>
+                                    <td>Reglamento Nacional de Edificaciones - Norma E.030</td>
+                                    <td class="action-cell"><a href="base_datos/3-Biblioteca Tecnica/Otras Normativas/" class="btn btn-outline btn-small"><i class="fa-solid fa-folder-open"></i> Acceder</a></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <!-- 6. Plantillas y Aportes -->
+                    <h3 class="category-title">Plantillas y Aportes</h3>
+                    <div class="table-container" style="margin-top: 1rem; margin-bottom: 1rem;">
+                        <table class="modern-table">
+                            <tbody>
+                                <tr>
+                                    <td>Plantillas Profesionales para Secciones Transversales en Civil 3D</td>
+                                    <td class="action-cell"><a href="base_datos/3-Biblioteca Tecnica/Plantillas y Aportes/" class="btn btn-outline btn-small"><i class="fa-solid fa-folder-open"></i> Acceder</a></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Monitoreo y Análisis Climático (Dashboard de 3 paneles) -->
+        <section id="clima" class="section bg-light">
+            <div class="container">
+                <h2 class="section-title">Monitoreo y Análisis Climático</h2>
+                <p class="section-subtitle">Evaluación en tiempo real de amenazas hidrometeorológicas y su impacto en la infraestructura.</p>
+                
+                <div class="dashboard-grid-3">
+                    <!-- Panel SENAMHI -->
+                    <div class="dashboard-card text-center">
+                        <h4 class="panel-title">Panel SENAMHI</h4>
+                        <div class="chart-placeholder map-placeholder mt-3">
+                            <img src="base_datos/4-Clima/SENAMHI/mapa_senamhi.png" alt="Mapa SENAMHI" style="width: 100%; height: 100%; object-fit: cover; border-radius: 4px; display: none;" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'">
+                            <div class="fallback-icon" style="display: flex; flex-direction: column; align-items: center; justify-content: center; height: 100%;">
+                                <i class="fa-solid fa-map"></i>
+                            </div>
+                        </div>
+                        <span class="d-block mt-2 font-weight-bold text-muted text-sm" style="display: block; margin-top: 1rem; font-weight: 600; font-size: 0.9rem;">Mapas de anomalías de precipitación</span>
+                    </div>
+
+                    <!-- Panel ENFEN -->
+                    <div class="dashboard-card text-center">
+                        <h4 class="panel-title">Panel ENFEN</h4>
+                        <div class="chart-placeholder mt-3">
+                            <img src="base_datos/4-Clima/ENFEN/grafico_sst.png" alt="Gráficas Hidrológicas" style="width: 100%; height: 100%; object-fit: cover; border-radius: 4px; display: none;" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'">
+                            <div class="fallback-icon" style="display: flex; flex-direction: column; align-items: center; justify-content: center; height: 100%;">
+                                <i class="fa-solid fa-water"></i>
+                            </div>
+                        </div>
+                        <span class="d-block mt-2 font-weight-bold text-muted text-sm" style="display: block; margin-top: 1rem; font-weight: 600; font-size: 0.9rem;">Gráficas hidrológicas y caudales</span>
+                    </div>
+
+                    <!-- Panel Artículos -->
+                    <div class="analysis-box dashboard-card" style="justify-content: flex-start; text-align: left;">
+                        <h4 class="panel-title text-center">Panel Artículos</h4>
+                        <div class="analysis-header mt-3" style="border-bottom:none; margin-bottom:0.5rem; padding-bottom:0;">
+                            <span class="badge bg-warning" style="margin-bottom:0.5rem;">Boletín Técnico</span>
+                            <h3 style="font-size:1.4rem; margin-top:0.5rem;">Impacto de El Niño Global</h3>
+                        </div>
+                        <div class="analysis-body">
+                            <p style="font-size: 0.95rem; line-height:1.5;">Evaluación de escenarios hidrológicos para reevaluar los caudales máximos de diseño con periodos de retorno de 100 a 500 años.</p>
+                            <p style="font-size: 0.95rem; line-height:1.5;">Implicancias para defensas ribereñas y modelos de escurrimiento.</p>
+                        </div>
+                        <a href="base_datos/4-Clima/Articulos/" class="btn btn-outline btn-small mt-2" style="width:100%; margin-top: auto;">Acceder a Artículos</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Artículos y Opinión (Blog) -->
+        <section id="blog" class="section">
+            <div class="container">
+                <h2 class="section-title">Artículos y Opinión</h2>
+                <p class="section-subtitle">Análisis técnico sobre ingeniería, resiliencia territorial y adopción de la metodología BIM.</p>
+                
+                <div class="blog-columns-container">
+                    <!-- Bloque 1: Artículos de Autoría -->
+                    <div class="blog-column">
+                        <h3 class="category-title" style="margin-bottom: 1.5rem;">Artículos de Autoría</h3>
+                        <article class="blog-card-modern">
+                            <div class="blog-img" style="background-image: url('base_datos/5-Articulos y opinion/Articulos_Autoria/portada_ejemplo.png'), url('https://images.unsplash.com/photo-1503387762-592deb58ef4e?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80')"></div>
+                            <div class="blog-content">
+                                <h4>Planificación urbana preventiva</h4>
+                                <p>La importancia de la microzonificación sísmica en la expansión urbana de las ciudades en desarrollo para prevenir desastres.</p>
+                                <a href="base_datos/5-Articulos y opinion/Articulos_Autoria/Planificacion_urbana/" class="btn btn-outline btn-small" style="margin-top: 1rem;">Leer más</a>
+                            </div>
+                        </article>
+                    </div>
+
+                    <!-- Bloque 2: Artículos sobre Gestión del Riesgo -->
+                    <div class="blog-column">
+                        <h3 class="category-title" style="margin-bottom: 1.5rem;">Artículos sobre Gestión del Riesgo</h3>
+                        <article class="blog-card-modern">
+                            <div class="blog-img" style="background-image: url('base_datos/5-Articulos y opinion/Articulos_Gestion de riesgo/portada_ejemplo.png'), url('https://images.unsplash.com/photo-1581094794329-c8112a89af12?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80')"></div>
+                            <div class="blog-content">
+                                <h4>Optimización en Obras Hidráulicas</h4>
+                                <p>Casos prácticos de integración del diseño geométrico de canales empleando Civil 3D y su articulación estructural con Revit.</p>
+                                <a href="base_datos/5-Articulos y opinion/Articulos_Gestion de riesgo/Optimizacion_Hidraulica/" class="btn btn-outline btn-small" style="margin-top: 1rem;">Leer más</a>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+                
+                <div class="disqus-container">
+                    <h3 class="comments-title">Comentarios de la Comunidad</h3>
+                    <div id="disqus_thread"></div>
+                    <script>
+                        var disqus_config = function () {
+                            this.page.url = window.location.href;  
+                            this.page.identifier = 'geosismica-blog'; 
+                        };
+                        (function() { 
+                            var d = document, s = d.createElement('script');
+                            s.src = 'https://geosismica-demo.disqus.com/embed.js'; 
+                            s.setAttribute('data-timestamp', +new Date());
+                            (d.head || d.body).appendChild(s);
+                        })();
+                    </script>
+                    <noscript>Por favor, activa JavaScript para ver los <a href="https://disqus.com/?ref_noscript">comentarios gestionados por Disqus.</a></noscript>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contacto -->
+        <section id="contacto" class="section bg-light text-dark">
+            <div class="container">
+                <h2 class="section-title">Contáctanos</h2>
+                <div class="grid contact-grid">
+                    <div class="contact-info">
+                        <h3>¿Tienes un proyecto en mente?</h3>
+                        <p>Nuestro equipo de expertos está listo para brindarte las mejores soluciones en ingeniería y proyectos BIM.</p>
+                        <ul class="contact-details" style="color: #333;">
+                            <li style="color: #333;"><i class="fa-solid fa-location-dot"></i> Pedro Ruiz Gallo, Jazán - Amazonas</li>
+                            <li style="color: #333;"><i class="fa-solid fa-envelope"></i> consultoriajm07@gmail.com</li>
+                            <li style="color: #333;"><i class="fa-solid fa-phone"></i> +51 963048101</li>
+                        </ul>
+                    </div>
+                    <form class="contact-form" onsubmit="event.preventDefault(); alert('¡Gracias por tu mensaje! Nos pondremos en contacto pronto.');">
+                        <div class="form-group">
+                            <input type="text" placeholder="Nombre completo" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" placeholder="Correo electrónico" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea placeholder="Cuéntanos sobre tu proyecto o consulta..." rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-block">Enviar Mensaje</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer Corporativo -->
+    <footer class="corporate-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <!-- Branding -->
+                <div class="footer-col branding-col">
+                    <div class="footer-logo">
+                        <img src="base_datos/1-Inicio/SOLO LOGO.png" alt="GEOSÍSMICA" class="footer-logo-img">
+                        <span>GEOSÍSMICA</span>
+                    </div>
+                    <p class="footer-description">Ingeniería para un territorio resiliente. Proyectos BIM E.I.R.L.</p>
+                </div>
+
+                <!-- Contacto del Consultor -->
+                <div class="footer-col contact-col">
+                    <h4>Información de Contacto</h4>
+                    <ul class="footer-contact-list">
+                        <li>
+                            <i class="fa-solid fa-user-tie"></i>
+                            <div>
+                                <strong>Consultor:</strong> José Luis López Vargas
+                            </div>
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-graduation-cap"></i>
+                            <div>
+                                <strong>Perfil:</strong> Ingeniero Civil | Maestrando en Gestión de Riesgo de Desastres (UNI)
+                            </div>
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-location-dot"></i>
+                            <div>
+                                <strong>Ubicación:</strong> Pedro Ruiz Gallo, Jazán - Amazonas
+                            </div>
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-envelope"></i>
+                            <div>
+                                <strong>Email:</strong> <a href="mailto:consultoriajm07@gmail.com">consultoriajm07@gmail.com</a>
+                            </div>
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-phone"></i>
+                            <div>
+                                <strong>Teléfono:</strong> <a href="tel:+51963048101">+51 963048101</a>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+                
+                <!-- Redes -->
+                <div class="footer-col links-col">
+                    <h4>Síguenos</h4>
+                    <div class="social-links-footer">
+                        <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2026 GEOSÍSMICA INGENIERIA Y PROYECTOS BIM E.I.R.L. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
